@@ -4,7 +4,6 @@
   import { listZipImages } from '$lib/zip/extract';
   import { googleAuthService } from '$lib/services/googleAuth';
   import { fetchDriveFile, type DriveApiError } from '$lib/utils/driveApi';
-  import DriveFileLoader from './DriveFileLoader.svelte';
 
   type SourceType = 'drive' | 'direct';
 
